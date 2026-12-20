@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hello, I'm RobinsonMatthew734
 
-<!--
-**RobinsonMatthew734/RobinsonMatthew734** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Programmer · Automating everything
 
-Here are some ideas to get you started:
+> Hi, I'm a software architect. Speaks Ukrainian. Writes Python & PyTorch. Enjoys gaming. Refactoring my side projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `Python & Flask`
+- `SQL & PostgreSQL`
+- `Julia`
+- `OCaml`
+- `SQL`
+- `JavaScript`
+- `Rust & WebAssembly`
+- Loves cycling
+- Always up for a good book recommendation
+- 📍 Based in San Jose
+- 🌱 Learning Finnish and Greek
+- 🔭 Currently building a small CLI tool
+- 🗣️ Speaks English & Italian
+- Learning Serbian & Russian
